@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "philosphy/Argumentieren/2. Kritik.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "2. Kritik"
             }
           }
         ]
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "philosphy/Argumentieren/2. Kritik.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline of 2. Kritik"
             }
           }
         ],
@@ -176,6 +176,8 @@
     "philosphy/Argumentieren/3. Argumente.md",
     "philosphy/Argumentieren/2. Kritik.md",
     "philosphy/Argumentieren/1. Methoden.md",
+    "philosphy/Argumentieren/4. Argumente Rekonstruieren.md",
+    "README.md",
     "Latin/03.10.2025.md",
     "Latin/Untitled.md",
     "philosphy/Argumentieren",
